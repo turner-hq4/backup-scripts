@@ -1,0 +1,9 @@
+# turner-hq4/backup-scripts
+coverage/
+*.bak
+.vscode/
+.cache/
+.pytest_cache/
+*.swp
+*.tar.gz
+.env
